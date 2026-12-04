@@ -17,7 +17,7 @@ app.get('/heavy', (req, res) => {
     for(let i = 0; i < 10000000000; i++) {}
 
     return res.json({
-        message: 'heavy process started...',
+        message: 'heavy process started..',
         serverAddress: ip.address()
     });
 })
